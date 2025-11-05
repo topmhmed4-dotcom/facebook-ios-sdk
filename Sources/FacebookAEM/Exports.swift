@@ -6,6 +6,6 @@
  * LICENSE file in the root directory of this source tree.
  */
 
-#if canImport(FBAEMKit)
+#if canImport(FBAEMKit)nm
 @_exported import FBAEMKit
 #endif
